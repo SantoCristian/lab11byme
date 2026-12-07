@@ -24,6 +24,7 @@ public final class ConcurrentGUI extends JFrame {
     private static final Logger LOGGER = LoggerFactory.getLogger(ConcurrentGUI.class);
     private final JLabel display = new JLabel();
 
+
     /**
      * Builds a new CGUI.
      */

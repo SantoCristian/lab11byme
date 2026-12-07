@@ -14,7 +14,6 @@ public final class JFrameUtil {
 
     private JFrameUtil() {
     }
-
     /**
      * Dimensions a JFrame to a percentage of the screen size.
      *
